@@ -1,0 +1,3188 @@
+[
+  {
+    "url": "http://cbs.seenon.com/?ecid=PRF-CBS-300115&PA=PRF-CBS-300115",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://cbsiprivacy.custhelp.com/app/answers/detail/a_id/1265",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://cbsitou.custhelp.com/app/answers/detail/a_id/1320/?tag=footer%3bfooter_nav",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://dw.cbsi.com/js/dw.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://dw.com.com/js/dw.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/assets/css/2012/r1/carousel/black_tooltip.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/assets/css/2012/r1/carousel/carousel.video.css",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/assets/css/url(",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/assets/css/c.css?f=2012/r1/site.css,2012/r1/account-game.css,homepage/2011/header.css,2012/r1/himym.css",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/assets/images/2012/r1/site/ShowNav_background2.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/assets/css/c.css?f=2012/r1/site.css,2012/r1/account-game.css,homepage/2011/header.css,2012/r1/himym.css",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/assets/images/2012/r1/site/connect/bg-connect-sub-nav-button.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/assets/css/2012/r1/ie78.css",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/assets/images/2013/site/show_nav/bg_blue_drop_down.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/assets/images/2013/site/show_nav/nav_on_blue.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/assets/images/show-nav-shadow.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/assets/css/c.css?f=2012/r1/site.css,2012/r1/account-game.css,homepage/2011/header.css,2012/r1/himym.css",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/assets/images/site/sprite.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/assets/css/carousel.css",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/cbs_cares/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/download/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/fan-awards-2013/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/feedback",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/schedule/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/2_broke_girls/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/48_hours/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/60_minutes/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/academy_of_country_music/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/academy_of_country_music/brad-paisley/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/academy_of_country_music/luke-bryan/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/acm-presents-tim-mcgraws-superstar-summer-night/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/amazing_race/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/american-baking-competition/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/big_bang_theory/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/big_brother/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/blue_bloods/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/brooklyn-da/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/cbs_evening_news/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/cbs_this_morning/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/clash_of_the_commercials/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/comedy-buzz-tour/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/comic-con-2013/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/criminal_minds/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/csi/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/csi/anatomy_of_a_tv_hit/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/csi_ny/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/dynasty/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/elementary/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/elementary/power-of-observation/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/emmy-awards/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/enterprise/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/everybody_hates_chris/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/fall-previews-2013/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/fall-previews-2013/between-takes/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/fall-previews-2013/sweepstakes/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/family_ties/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/grammys/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/happy_days/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/hawaii_five_0/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/hostages/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/how_i_met_your_mother/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/how_i_met_your_mother/about/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/how_i_met_your_mother/barneys_blog",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/how_i_met_your_mother/cast/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/how_i_met_your_mother/connect/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/how_i_met_your_mother/episodes/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/how_i_met_your_mother/music-vault/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/how_i_met_your_mother/news/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/how_i_met_your_mother/photos/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/how_i_met_your_mother/shop/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/how_i_met_your_mother/video/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/how_i_met_your_mother/video_trivia/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/i_love_lucy/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/intelligence/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/jeff_and_jordan_do_america/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/jesse_stone/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/kennedy_center_honors/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/late_late_show/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/late_show/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/laverne_and_shirley/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/lets_make_a_deal/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/lets_make_a_deal/zonk/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/liveonletterman/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/macgyver/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/melrose_place/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/mike_and_molly/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/mike_and_molly/sweepstakes/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/mom/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/ncis/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/ncis/inside-ncis/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/ncis_los_angeles/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/new-season-central/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/peoples_choice_awards/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/perry_mason/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/person_of_interest/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/person_of_interest/sweepstakes",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/rules_of_engagement/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/sports/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/star_trek/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/star_trek_animated/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/star_trek_deep_space_9/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/star_trek_the_next_generation/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/star_trek_voyager/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/survivor/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/survivor/after-show/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/taxi/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/taylor_swift/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/the-crazy-ones/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/the-millers/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/the_bold_and_the_beautiful/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/the_brady_bunch/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/the_good_wife/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/the_mentalist/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/the_price_is_right/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/the_talk/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/the_twilight_zone/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/the_young_and_the_restless/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/tip-cup/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/tony_awards/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/two_and_a_half_men/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/under-the-dome/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/undercover_boss/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/unforgettable/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/vegas/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/victorias_secret/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/watch_magazine/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/shows/we-are-men/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/sitesearch/results/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/superbowl/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/superbowl/commercials/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com/watch/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/images/2013/site/show_nav/arrow_more.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/images/2013/site/show_nav/bg_blue_drop_down.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/images/2013/site/show_nav/img_nav_divider.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/images/2013/site/show_nav/nav_bg_blue_repeat.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/images/2013/site/show_nav/nav_on_blue.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/images/2013/site/show_nav/spacer.gif",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/images/content/shows/himym/hey-nanny-nanny.jpg",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/images/site/2012/r1/show-navigation/column-divider-vert.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/images/site/2012/r1/show-navigation/nav-body-bg.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/images/site/2012/r1/show-navigation/nav-bottom-bg.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/images/site/2012/r1/show-navigation/nav-top-bg.png",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/js/ad_utils.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/js/cbs/cbs.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/js/cbs/form/cbs.form.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/js/cbs/show/cbs.show.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/js/cbs/v2/account/cbs.v2.account.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/js/cbs/v2/graph/cbs.v2.graph.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/js/cbs/v2/social/cbs.v2.social.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/js/dw_site/himym.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/js/jquery.tools.min_1_2_6.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/js/modernizr.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/js/s_code_tm.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/js/show/shop.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/assets/min/js/dw_global_mr45.min.js",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/cbs_cares/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/download/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/fan-awards-2013/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/feedback",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/schedule/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/2_broke_girls/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/48_hours/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/60_minutes/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/academy_of_country_music/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/academy_of_country_music/brad-paisley/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/academy_of_country_music/luke-bryan/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/acm-presents-tim-mcgraws-superstar-summer-night/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/amazing_race/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/american-baking-competition/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/big_bang_theory/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/big_brother/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/blue_bloods/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/brooklyn-da/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/cbs_evening_news/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/cbs_this_morning/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/clash_of_the_commercials/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/comedy-buzz-tour/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/comic-con-2013/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/criminal_minds/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/csi/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/csi/anatomy_of_a_tv_hit/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/csi_ny/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/dynasty/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/elementary/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/elementary/power-of-observation/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/emmy-awards/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/enterprise/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/everybody_hates_chris/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/fall-previews-2013/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/fall-previews-2013/between-takes/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/fall-previews-2013/sweepstakes/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/family_ties/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/grammys/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/happy_days/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/hawaii_five_0/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/hostages/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/how_i_met_your_mother/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/how_i_met_your_mother/about/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/how_i_met_your_mother/barneys_blog",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/how_i_met_your_mother/cast/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/how_i_met_your_mother/connect/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/how_i_met_your_mother/episodes/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/how_i_met_your_mother/music-vault/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/how_i_met_your_mother/news/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/how_i_met_your_mother/photos/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/how_i_met_your_mother/shop/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/how_i_met_your_mother/video/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/how_i_met_your_mother/video_trivia/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/i_love_lucy/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/intelligence/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/jeff_and_jordan_do_america/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/jesse_stone/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/kennedy_center_honors/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/late_late_show/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/late_show/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/laverne_and_shirley/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/lets_make_a_deal/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/lets_make_a_deal/zonk/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/liveonletterman/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/macgyver/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/melrose_place/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/mike_and_molly/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/mike_and_molly/sweepstakes/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/mom/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/ncis/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/ncis/inside-ncis/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/ncis_los_angeles/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/new-season-central/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/peoples_choice_awards/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/perry_mason/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/person_of_interest/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/person_of_interest/sweepstakes",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/rules_of_engagement/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/sports/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/star_trek/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/star_trek_animated/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/star_trek_deep_space_9/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/star_trek_the_next_generation/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/star_trek_voyager/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/survivor/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/survivor/after-show/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/taxi/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/taylor_swift/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/the-crazy-ones/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/the-millers/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/the_bold_and_the_beautiful/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/the_brady_bunch/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/the_good_wife/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/the_mentalist/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/the_price_is_right/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/the_talk/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/the_twilight_zone/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/the_young_and_the_restless/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/tip-cup/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/tony_awards/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/two_and_a_half_men/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/under-the-dome/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/undercover_boss/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/unforgettable/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/vegas/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/victorias_secret/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/watch_magazine/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/shows/we-are-men/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/sitesearch/results/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/superbowl/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/superbowl/commercials/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://heynannynanny.com:80/watch/",
+    "reason": "not-in-selected-inventory",
+    "discovered_from": "http://heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://i.i.cbsi.com/cnwk.1d/Ads/common/manta/adFunctionsD-cbs.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://i.i.cbsi.com/cnwk.1d/Aud/javascript/apex.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://i.i.com.com/cnwk.1d/Ads/common/manta/adFunctionsD-cbs.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://i.i.com.com/cnwk.1d/Aud/javascript/apex.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://legalterms.cbsinteractive.com/adchoice/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://legalterms.cbsinteractive.com/privacy/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://legalterms.cbsinteractive.com/terms-of-use/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://linsonbreastlawsuit.com/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbs.com/account/login",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbs.com/casting/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbs.com/connect/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbs.com/eye-lerts",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbs.com/info/captioning/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbs.com/info/user_services/fb_global_form.php",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbs.com/schedule/video-description/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbs.com/site-map",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbs.com/sitecommon/images/favicon.ico",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbs.com/user/signup",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbsaroundtheworld.com/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbscorporation.com/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbscorporation.com/careers",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbscorporation.com/portfolio.php?division=94",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbsinteractive.com/advertise/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbsnews.com/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbssports.com/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbssports.com/nfl/superbowl/live/online/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbsstatic.com/assets/css/2012/r1/carousel/carousel.video.css",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbsstatic.com/assets/css/2012/r1/himym.css",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbsstatic.com/assets/css/2012/r1/site.css",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbsstatic.com/assets/css/carousel.css",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbsstatic.com/assets/css/homepage/2011/header.css",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbsstatic.com/assets/css/open_graph.css",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.cbsstatic.com/sitecommon/images/favicon.ico",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/assets/css/c.css?f=2012/r1/site.css,homepage/2011/header.css,open_graph.css,2012/r1/himym.css",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/assets/images/content/shows/himym/hey-nanny-nanny.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/assets/images/site/2012/r1/show-navigation/column-divider-vert.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/assets/images/site/2012/r1/show-navigation/nav-body-bg.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/assets/images/site/2012/r1/show-navigation/nav-bottom-bg.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/assets/images/site/2012/r1/show-navigation/nav-top-bg.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/assets/js/ad_utils.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/assets/js/cbs/action/cbs.action.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/assets/js/cbs/cbs.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/assets/js/cbs/form/cbs.form.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/assets/js/cbs/show/cbs.show.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/assets/js/cbs/uf/cbs.uf.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/assets/js/cbs/uf/cbs.uf.notices.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/assets/js/cbs/v2/account/cbs.v2.account.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/assets/js/cbs/v2/social/cbs.v2.social.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/assets/js/dw_global_mr45.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/assets/js/dw_site/himym.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/assets/js/jquery.tools.min_1_2_6.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/awards/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/buzz/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/comiccon/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/download",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/originals/around_the_world_for_free/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/schedule/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/2_broke_girls/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/48_hours/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/60_minutes/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/acma/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/amazing_race/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/amazing_race/sweepstakes/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/baking-show",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/beverly_hills_90210",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/big_bang_theory/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/big_bang_theory/ultimate-fan",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/big_brother/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/blue_bloods/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/boston_pops/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/cbs_evening_news/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/cbs_this_morning/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/clash_of_the_commercials/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/comedy-mondays",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/comedy-mondays/sweepstakes/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/criminal_minds/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/criminal_minds/game/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/csi/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/csi/anatomy_of_a_tv_hit/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/csi_ny/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/dogs_in_the_city/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/dynasty",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/elementary",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/enterprise",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/everybody_hates_chris",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/fall-premieres-2012",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/family_ties",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/grammys/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/happy_days",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/hawaii_five_0/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/holiday_central/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/how_i_met_your_mother/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/how_i_met_your_mother/about/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/how_i_met_your_mother/barneys_blog",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/how_i_met_your_mother/cast/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/how_i_met_your_mother/connect/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/how_i_met_your_mother/episodes/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/how_i_met_your_mother/forum/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/how_i_met_your_mother/photos/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/how_i_met_your_mother/video/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/i_love_lucy",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/jeff_and_jordan_do_america/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/jesse_stone/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/kennedy_center_honors/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/late_late_show/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/late_show/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/laverne_and_shirley",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/lets_make_a_deal/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/liveonletterman/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/macgyver",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/made_in_jersey",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/melrose_place",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/mike_and_molly/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/ncis/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/ncis_los_angeles/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/peoples_choice_awards/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/perry_mason",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/person_of_interest/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/rules_of_engagement/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/sports/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/star_trek",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/star_trek_animated",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/survivor/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/survivor/player_of_the_week/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/taxi",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/taylor_swift",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/the-job",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/the_bold_and_the_beautiful/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/the_brady_bunch",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/the_good_wife/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/the_love_boat",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/the_mentalist/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/the_price_is_right/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/the_talk/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/the_twilight_zone",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/the_young_and_the_restless",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/tony_awards/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/two_and_a_half_men/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/undercover_boss/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/unforgettable/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/vegas",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/victorias_secret/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/shows/watch_magazine/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/sitesearch/results/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/stage-side-live",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/superbowl/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com/video/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/assets/css/c.css?f=2012/r1/site.css,homepage/2011/header.css,open_graph.css,2012/r1/himym.css",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/assets/images/content/shows/himym/hey-nanny-nanny.jpg",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/assets/images/site/2012/r1/show-navigation/column-divider-vert.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/assets/images/site/2012/r1/show-navigation/nav-body-bg.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/assets/images/site/2012/r1/show-navigation/nav-bottom-bg.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/assets/images/site/2012/r1/show-navigation/nav-top-bg.png",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/assets/js/ad_utils.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/assets/js/cbs/action/cbs.action.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/assets/js/cbs/cbs.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/assets/js/cbs/form/cbs.form.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/assets/js/cbs/show/cbs.show.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/assets/js/cbs/uf/cbs.uf.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/assets/js/cbs/uf/cbs.uf.notices.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/assets/js/cbs/v2/account/cbs.v2.account.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/assets/js/cbs/v2/social/cbs.v2.social.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/assets/js/dw_global_mr45.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/assets/js/dw_site/himym.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/assets/js/jquery.tools.min_1_2_6.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/assets/js/s_code_tm.js",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/awards/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/buzz/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/comiccon/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/download",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/originals/around_the_world_for_free/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/schedule/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/2_broke_girls/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/48_hours/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/60_minutes/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/acma/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/amazing_race/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/amazing_race/sweepstakes/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/baking-show",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/beverly_hills_90210",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/big_bang_theory/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/big_brother/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/blue_bloods/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/cbs_evening_news/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/cbs_this_morning/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/clash_of_the_commercials/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/comedy-mondays",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/comedy-mondays/sweepstakes/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/criminal_minds/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/criminal_minds/game/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/csi/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/csi/anatomy_of_a_tv_hit/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/csi_ny/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/dogs_in_the_city/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/dynasty",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/elementary",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/enterprise",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/everybody_hates_chris",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/fall-premieres-2012",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/family_ties",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/grammys/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/happy_days",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/hawaii_five_0/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/holiday_central/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/how_i_met_your_mother/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/how_i_met_your_mother/about/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/how_i_met_your_mother/barneys_blog",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/how_i_met_your_mother/cast/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/how_i_met_your_mother/connect/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/how_i_met_your_mother/episodes/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/how_i_met_your_mother/forum/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/how_i_met_your_mother/giveaway/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/how_i_met_your_mother/photos/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/how_i_met_your_mother/video/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/i_love_lucy",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/jeff_and_jordan_do_america/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/jesse_stone/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/kennedy_center_honors/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/late_late_show/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/late_show/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/laverne_and_shirley",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/lets_make_a_deal/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/liveonletterman/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/macgyver",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/melrose_place",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/mike_and_molly/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/ncis/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/ncis/inside-ncis",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/ncis_los_angeles/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/peoples_choice_awards/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/perry_mason",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/person_of_interest/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/rules_of_engagement/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/sports/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/stage-side-live",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/star_trek",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/star_trek_animated",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/survivor/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/survivor/player_of_the_week/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/taxi",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/taylor_swift",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/the-job",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/the_bold_and_the_beautiful/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/the_brady_bunch",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/the_good_wife/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/the_love_boat",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/the_mentalist/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/the_price_is_right/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/the_talk/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/the_twilight_zone",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/the_young_and_the_restless",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/tony_awards/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/two_and_a_half_men/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/undercover_boss/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/unforgettable/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/vegas",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/victorias_secret/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/shows/watch_magazine/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/sitesearch/results/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/superbowl/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.heynannynanny.com:80/video/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.lorenzovonmatterhorn.com/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.tvguidelines.org/ratings.htm",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "http://www.twitter.com/himym_cbs",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://cbsi.secure.force.com/CBSi/knowledgehome",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://cbsi.secure.force.com/CBSi/sitefeedback?template=template_cbsent&referer=cbs.com&cfs=SFS_1",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com:80/",
+    "depth": 1
+  },
+  {
+    "url": "https://plus.google.com/u/0/b/118191554297103244451/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://www.cbs.com/account/login/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://www.cbs.com/user/signup/",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://heynannynanny.com/",
+    "depth": 1
+  },
+  {
+    "url": "https://www.facebook.com/HowIMetYourMotherCBS",
+    "reason": "external-host-not-allowed",
+    "discovered_from": "http://www.heynannynanny.com/",
+    "depth": 1
+  }
+]

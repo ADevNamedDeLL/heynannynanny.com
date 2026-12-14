@@ -1,0 +1,25 @@
+div.cbs-photo-gallery-large-img-wrapper a {display:block; overflow:hidden; border:0}
+div.cbs-photo-gallery-large-img-wrapper a img {margin:0}
+
+a.browse.recaps {width:19px; height:78px; border:1px solid #d3d3d3}
+a.browse.video {width:19px; height:78px; border:1px solid #d3d3d3}
+.cbs-simple-scrollable.recaps div.item {padding:9px; border:1px solid #d3d3d3;}
+
+div#cbs-show-navigation a.cbs-show-logo {
+    width: auto;
+    min-width: 180px;
+}
+
+a.older-posts {border:1px solid #bbbbbb;}
+
+div.cast-list div.item {width:104px}
+div.cast-list div.shadow2 {border:1px solid #cdcdcd;}
+
+html>body div#cbs-video-metadata-wrapper div#ad300x60 { margin-top:11px; }
+div#video-metadata-display-wrapper div#ad300x60 { *margin-top:11px;}
+div#video-metadata-display-wrapper div#ad300x60_pause { *margin-top:11px; }
+div#video-metadata-display-wrapper div.pauseAdWrapper { margin-top:35px; }
+
+#connect-sub-sub-nav li {background:url(/assets/images/2012/r1/site/connect/bg-connect-sub-nav-button.png) repeat-x top;}
+
+div#cbs-show-navigation {*z-index:10;}
