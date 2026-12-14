@@ -1,12 +1,12 @@
-![Hey Nanny Nanny — Website](images/hey-nanny-nanny.jpg)
+![Hey Nanny Nanny — Website](images/site.jpg)
 
 # Hey Nanny Nanny
 
 Archived reconstruction of the Hey Nanny Nanny page captured on September 7, 2013.
 
-## Archived source
+**Click <a href="https://adevnameddell.github.io/heynannynanny.com/" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
 
-**[View the archived site on the Wayback Machine](https://web.archive.org/web/20130907101352/http://heynannynanny.com/)**
+The aim is to retain the original presentation, content, imagery, navigation, and overall layout while keeping recovered assets available locally where possible.
 
 ## Project files
 
@@ -33,4 +33,4 @@ Then visit `http://localhost:8000`.
 This is an unofficial archival and educational reconstruction. It is not affiliated with, endorsed by, or connected to CBS or the original creators. Original names, text, images, and other materials remain the property of their respective owners.
 
 
-The original bulletin heading, “Heynannynanny.com Bulletin Dated 10/8/12:”, is displayed in its black banner above the poster artwork. This heading was recovered from the original archived HTML.
+This is an unofficial archival and educational reconstruction. It is not affiliated with, endorsed by, or connected to the original website's creators or any referenced organizations. Names, text, images, and other original materials remain the property of their respective owners.
