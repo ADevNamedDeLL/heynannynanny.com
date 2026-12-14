@@ -30,7 +30,4 @@ Then visit `http://localhost:8000`.
 
 ## Preservation notice
 
-This is an unofficial archival and educational reconstruction. It is not affiliated with, endorsed by, or connected to CBS or the original creators. Original names, text, images, and other materials remain the property of their respective owners.
-
-
 This is an unofficial archival and educational reconstruction. It is not affiliated with, endorsed by, or connected to the original website's creators or any referenced organizations. Names, text, images, and other original materials remain the property of their respective owners.
