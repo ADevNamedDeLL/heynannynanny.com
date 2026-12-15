@@ -18,7 +18,7 @@ The aim is to retain the original presentation, content, imagery, navigation, an
 
 The original page was embedded inside a large CBS site wrapper containing CBS navigation, account controls, advertising code, tracking scripts, and unrelated interface elements. Those CBS elements have been removed from the active page. The original Hey Nanny Nanny bulletin artwork is displayed directly and centered, with its two original clickable image-map links retained. A preservation disclaimer footer is included. No replacement artwork or new page sections were added.
 
-## Run locally
+## Or Run locally
 
 Open `index.html` in a browser, or run a local server from this directory:
 
